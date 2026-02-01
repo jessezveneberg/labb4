@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Екологічна освіта + JS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header" id="logo">
+        <h1>Екологічна освіта в Україні</h1>
+        <nav>
+            <ul class="main-menu">
+                <li><a href="#" class="menu-item">Головна</a></li>
+                <li><a href="#" class="menu-item">Курси</a></li>
+                <li><a href="#" class="menu-item">Проекти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Кнопка зі спливаючим вікном -->
+        <section class="card">
+            <button id="infoBtn">Дізнатися більше про курси</button>
+        </section>
+
+        <!-- Конвертер температури -->
+        <section class="card">
+            <h2>Конвертер температури (°C → °F)</h2>
+            <input type="number" id="celsius" placeholder="Введіть °C">
+            <button id="convertBtn">Конвертувати</button>
+            <p id="result"></p>
+        </section>
+
+        <!-- Завантаження файлу -->
+        <section class="card">
+            <h2>Завантажте фото вашого еко-проєкту</h2>
+            <input type="file" id="fileUpload">
+            <p id="fileStatus"></p>
+        </section>
+
+        <!-- Гра -->
+        <section class="card">
+            <h2>Гра: Вгадай число (від 1 до 10)</h2>
+            <input type="number" id="guessInput" min="1" max="10">
+            <button id="guessBtn">Спробувати</button>
+            <p id="gameResult"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Екологічна освіта</p>
+    </footer>
+
+    <!-- Підключення JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* 1. Загальні стилі */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* 2. Клас .header — 4 властивості */
+.header {
+    background-color: #2c6f3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 3. Клас .card — 5 властивостей */
+.card {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 4. Клас .highlight — 3 властивості */
+.highlight {
+    background-color: #e6f4ea;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* 5. Стилізація меню — виконання завдання 4 */
+.main-menu {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.main-menu li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: white;
+    padding: 10px 16px;
+    display: block;
+    background-color: #3a8b4d;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.menu-item:hover {
+    background-color: #5cb870;
+}
+
+.menu-item:active {
+    background-color: #22552d;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e0e0e0;
+    margin-top: 40px;
+}
